@@ -1,0 +1,2 @@
+[console_scripts]
+onetoo-search = onetoo_search.cli:main

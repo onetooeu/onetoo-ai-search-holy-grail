@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sample.one",
+    "manifest_url": "publisher1/manifest.json"
+  },
+  {
+    "id": "sample.two",
+    "manifest_url": "publisher2/manifest.json"
+  }
+]

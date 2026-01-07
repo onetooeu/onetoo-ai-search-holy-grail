@@ -1,0 +1,2 @@
+AI Search should return proof bundles: hash, signatures, manifest references.
+No personalization.

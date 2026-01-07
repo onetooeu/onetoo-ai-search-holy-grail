@@ -1,0 +1,1 @@
+Archival profile: append-only history, key rotation logs, incidents.

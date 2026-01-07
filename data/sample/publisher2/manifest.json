@@ -1,0 +1,19 @@
+{
+  "publisher": {
+    "id": "sample.two",
+    "manifest_url": "",
+    "keys_url": null
+  },
+  "artifacts": [
+    {
+      "url": "https://sample.two/doc3",
+      "title": "Archival Profile",
+      "language": "en",
+      "content_url": "publisher2/doc3.txt",
+      "signature_url": null,
+      "archival": true,
+      "published": "2026-01-03T00:00:00Z",
+      "indexed": "2026-01-07T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "publisher": {
+    "id": "sample.one",
+    "manifest_url": "",
+    "keys_url": null
+  },
+  "artifacts": [
+    {
+      "url": "https://sample.one/doc1",
+      "title": "TFWS Philosophy",
+      "language": "en",
+      "content_url": "publisher1/doc1.txt",
+      "signature_url": null,
+      "archival": false,
+      "published": "2026-01-01T00:00:00Z",
+      "indexed": "2026-01-07T00:00:00Z"
+    },
+    {
+      "url": "https://sample.one/doc2",
+      "title": "Proof Bundles",
+      "language": "en",
+      "content_url": "publisher1/doc2.txt",
+      "signature_url": null,
+      "archival": false,
+      "published": "2026-01-02T00:00:00Z",
+      "indexed": "2026-01-07T00:00:00Z"
+    }
+  ]
+}
